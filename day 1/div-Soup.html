@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Div Soup Starter</title>
+  </head>
+
+    <!--
+      TASK 1:
+      Refactor this page from div-heavy structure to semantic HTML.
+
+      Replace divs with:
+      <header>, <nav>, <main>, <section>, <article>, <footer>
+
+      IMPORTANT:
+      - Do NOT change the text/content.
+      - You MAY keep class names.
+      - Keep exactly ONE <main>.
+    -->
+
+    <body>
+
+      <header>
+        <section class="branding">
+            <div class="logo">🌟</div>
+            <h1 class="title">NeXTStack Daily News</h1>
+            <p>A fake site for practicing semantic HTML</p>
+        </section>
+
+        <nav>
+          <div class="link"><a href="#top">Home</a></div>
+          <div class="link"><a href="#stories">Stories</a></div>
+          <div class="link"><a href="#about">About</a></div>
+          <div class="link"><a href="#contact">Contact</a></div>
+        </nav>
+      </header>
+
+      <main class="content">
+        <section class="intro" id="top">
+          <h2 class="heading">Welcome</h2>
+          <p>
+            Today you’ll refactor a “div soup” page into semantic HTML so screen
+            readers and teammates can understand the structure.
+          </p>
+        </section>
+
+        <section class="group" id="stories">
+          <h1 class="heading">Top Stories</h1>
+
+          <article class="cards">
+            <div class="card">
+              <h3 class="card-title">Story 1: Why HTML Structure Matters</div>
+              <p class="card-body">
+                Semantic tags provide meaning to the page structure, not styling.
+              </p>
+              <p class="card-meta">Posted: Monday</p>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Story 2: One &lt;main&gt; Per Page</h3>
+              <p class="card-body">
+                The &lt;main&gt; element helps assistive tech skip repeated
+                content and find the primary content faster.
+              </p>
+              <p class="card-meta">Posted: Monday</p>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Story 3: Teams Love Clear Markup</h3>
+              <p class="card-body">
+                Semantic HTML helps other developers quickly understand layout
+                intent.
+              </p>
+              <p class="card-meta">Posted: Monday</p>
+            </article>
+        </section>
+
+        <section class="group" id="about">
+          <h4>About This Page</h4>
+          <p>
+            This page is intentionally built with too many divs. Your goal is to
+            refactor it into semantic HTML while keeping the content the same.
+          </p>
+        </section>
+
+        <section class="group" id="contact">
+          <h4>Contact</h4>
+          <p>
+            For now, this page has no form. We’ll build accessible forms later
+            this week.
+          </p>
+        </section>
+      </main>
+
+      <footer>
+        <div class="fineprint">© 2026 NeXTStack Practice Site</div>
+      </footer>
+    </body>
+</html>
